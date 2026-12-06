@@ -44,6 +44,30 @@ header{display:flex;align-items:center;justify-content:space-between;padding:18p
 .mv{display:flex;gap:6px}
 .mv button{width:44px;height:40px;border-radius:10px;background:var(--bg);color:var(--lime)}
 .mv button:disabled{opacity:.25}
+.hero{margin:0 -16px;padding:6px 20px 20px;border-radius:0 0 24px 24px}
+.hr{display:flex;justify-content:space-between;align-items:center}
+.back{color:var(--lime);font-size:18px;font-weight:700;padding:10px 0}
+.hero h1{font-size:44px;font-weight:800;margin:14px 0 12px;line-height:1}
+.hs{color:var(--mu);font-size:15px;letter-spacing:.5px}
+.hs b{color:var(--lime);font-size:34px;margin-right:8px;font-weight:800}
+.seg{display:flex;gap:6px;margin-top:14px}
+.seg i{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.2)}
+.seg i.on{background:var(--lime)}
+.stat{display:flex;justify-content:space-between;align-items:center;background:var(--card);border-radius:18px;padding:12px 20px;margin:16px 0 12px;font-weight:700;color:var(--mu);letter-spacing:.5px}
+.stat select{width:auto;background:transparent;border:0;border-left:1px solid var(--line);border-radius:0;padding:6px 6px 6px 16px;color:#fff;font-weight:800}
+.rc{display:block;width:100%;text-align:left;background:var(--card);border-radius:20px;padding:20px 22px;margin:0 0 12px}
+.rc.past{opacity:1}
+.rt{display:flex;justify-content:space-between;align-items:center;font-size:23px;font-weight:800}
+.rt .chev{color:var(--lime);font-size:30px;line-height:1}
+.rcat{display:flex;align-items:center;gap:10px;margin:12px 0;color:var(--lime);font-weight:800;font-size:18px}
+.rd{color:var(--mu);font-size:16px}
+.rd .lv{color:#ff3b3b;font-weight:800}
+.live{color:#ff3b3b;font-weight:800}
+.r3 .live::before{content:"";width:9px;height:9px;border-radius:50%;background:#ff3b3b;flex:none}
+.tg{position:relative;width:60px;height:36px;border-radius:18px;background:#3a5360;flex:none}
+.tg::after{content:"";position:absolute;top:4px;left:4px;width:28px;height:28px;border-radius:50%;background:#fff;transition:left .15s}
+.tg.on{background:#d4ff4a}
+.tg.on::after{left:28px}
 .empty{padding:34px 10px;text-align:center;color:var(--mu)}
 .empty b{display:block;color:var(--tx);font-size:19px;margin-bottom:6px}
 nav{position:fixed;left:0;right:0;bottom:0;background:#0a2f40;display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
@@ -69,6 +93,48 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--lime);outl
 .btn.d{background:transparent;color:var(--red);border:1px solid var(--red);font-weight:600}
 .note{color:var(--mu);font-size:15px;margin:10px 0 0;line-height:1.35}
 .toast{position:fixed;left:16px;right:16px;top:calc(12px + env(safe-area-inset-top,0px));max-width:528px;margin:0 auto;background:var(--lime);color:var(--bg);font-weight:700;padding:14px 16px;border-radius:14px;z-index:30}
+/* compacto */
+body{font-size:15px}
+#app{padding-bottom:120px}
+header{padding:12px 4px 6px}
+.logo{font-size:21px}
+.ib{width:40px;height:40px}.ib svg{width:22px;height:22px}
+.chip{padding:6px 12px;font-size:14px}
+.bar{width:5px;height:15px}
+.sec{font-size:13px;margin:14px 4px 6px}
+.card{border-radius:16px;padding:2px 14px}
+.row{padding:11px 0}
+.r1{font-size:16px}.r1 .l{gap:10px}
+.r2,.r3{margin-top:4px;font-size:13px}
+.gh{font-size:13px;margin:16px 4px 6px}
+.mini{font-size:13px}
+.ord{padding:6px 0;font-size:15px}
+.mv button{width:38px;height:34px}
+.hero{padding:2px 16px 14px;border-radius:0 0 20px 20px}
+.back{font-size:15px;padding:8px 0}
+.hero h1{font-size:30px;margin:8px 0 8px}
+.hs{font-size:12px}.hs b{font-size:24px;margin-right:6px}
+.seg{margin-top:10px}.seg i{height:6px}
+.stat{padding:9px 16px;margin:12px 0 8px;font-size:12.5px;border-radius:14px}
+.stat select{font-size:14px;padding:4px 4px 4px 12px}
+.rc{padding:13px 16px;border-radius:16px;margin:0 0 8px;cursor:pointer}
+.rt{font-size:17px}
+.chev{color:var(--lime);font-size:22px;line-height:1;margin-left:auto}
+.rcat{gap:8px;margin:8px 0 6px;font-size:13px}
+.rd{font-size:12.5px}
+.ck{width:28px;height:28px;border-radius:50%;border:2px solid var(--mu);color:transparent;display:grid;place-items:center;font-size:15px;font-weight:800;flex:none}
+.ck.on{background:var(--lime);border-color:var(--lime);color:var(--bg)}
+.tg{width:46px;height:28px;border-radius:14px}.tg::after{width:20px;height:20px}.tg.on::after{left:22px}
+.empty{padding:24px 10px}.empty b{font-size:16px}
+nav button{padding:7px 0 8px;font-size:12px;gap:2px}nav svg{width:22px;height:22px}
+.fab{width:48px;height:48px;border-radius:15px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}.fab svg{width:24px;height:24px}
+.sheet{padding:16px 16px calc(18px + env(safe-area-inset-bottom,0px))}.sheet h2{font-size:18px;margin-bottom:10px}
+label{font-size:13px;margin:10px 0 5px}
+input,select{padding:9px 12px;font-size:15px}
+.sw button{width:30px;height:30px}
+.btns{margin-top:16px}.btn{padding:11px;font-size:15px;border-radius:12px}
+.note{font-size:13px}
+.toast{padding:11px 14px;font-size:14px}
 @media (prefers-reduced-motion:no-preference){.sheet{animation:up .22s ease-out}@keyframes up{from{transform:translateY(40px);opacity:.4}}}
 </style>
 </head>
@@ -91,7 +157,7 @@ try{const raw=localStorage.getItem('cc1');if(raw)S=JSON.parse(raw)}catch(e){}
 if(!S.groups){S.groups=[{id:'g1',name:'Monoposto'},{id:'g2',name:'Carros esportivos'}]}
 if(!S.cats.length&&!S.seeded){S.cats=[{id:'c1',name:'Formula 1',color:COLORS[0],g:'g1'},{id:'c2',name:'Formula 2',color:COLORS[1],g:'g1'},{id:'c3',name:'IndyCar',color:COLORS[4],g:'g1'}];S.seeded=1}
 S.cats.forEach(c=>{if(c.g===undefined)c.g=(['Formula 1','Formula 2','IndyCar'].includes(c.name)?'g1':'')});
-let tab='home',filter='all',sheet=null,toast='',confirmDel=false;
+let tab='home',filter='all',sheet=null,toast='',confirmDel=false,curCat=null,catYear=null;
 const $=s=>document.querySelector(s);
 const esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>'i'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
@@ -115,11 +181,24 @@ const ts=r=>new Date(r.date+'T'+(r.time||'00:00')).getTime();
 const cat=id=>S.cats.find(c=>c.id===id)||{name:'Sem categoria',color:'#556'};
 function rel(t){const d=t-Date.now();if(d<0)return 'encerrada';const m=Math.round(d/6e4);if(m<60)return 'em '+Math.max(m,1)+' min';const h=Math.floor(m/60);if(h<48)return 'em '+h+(h===1?' hora':' horas');const dd=Math.floor(h/24);return 'em '+dd+' dias'}
 function dlabel(r){const d=new Date(r.date+'T12:00');return d.toLocaleDateString('pt-BR',{weekday:'short',day:'numeric',month:'short'}).replace('.,',',')}
-function raceRow(r){const c=cat(r.cat),t=ts(r),past=t<Date.now();
+function raceRow(r){const c=cat(r.cat),t=ts(r),past=t+LIVE<Date.now(),live=t<=Date.now()&&!past;
  return `<button class="row ${past?'past':''}" data-edit="${r.id}">
  <div class="r1"><span class="l"><span class="bar" style="background:${c.color}"></span><span class="t">${esc(c.name)}</span></span><span class="s">${esc(r.name)}</span></div>
  <div class="r2"><span>${esc(r.place)}</span><span>${esc(r.info)}</span></div>
- <div class="r3"><span>${ICON.cal} ${dlabel(r)} &nbsp; ${ICON.clock} ${r.time||'--:--'}</span><span class="${r.lead>=0?'bell':''}">${rel(t)} ${r.lead>=0?ICON.bell:''}</span></div></button>`}
+ <div class="r3"><span>${ICON.cal} ${dlabel(r)} &nbsp; ${ICON.clock} ${r.time||'--:--'}</span>${live?`<span class="live">Ao Vivo</span>`:`<span class="${nOn(r)?'bell':''}">${rel(t)}</span>`}</div></button>`}
+function catPage(){
+ const c=S.cats.find(x=>x.id===curCat);if(!c){tab='cats';return ''}
+ const all=S.races.filter(r=>r.cat===c.id).sort((a,b)=>ts(a)-ts(b));
+ const ny=new Date().getFullYear();
+ const yrs=[...new Set(all.map(r=>+r.date.slice(0,4)).concat([ny]))].sort();
+ if(catYear===null||!yrs.includes(catYear))catYear=ny;
+ const L=all.filter(r=>+r.date.slice(0,4)===catYear),dn=L.filter(done),up=L.filter(r=>!done(r));
+ const card=r=>{const t=ts(r),d=done(r),lv=t<=Date.now()&&!d;
+  return `<div class="rc ${d?'past':''}" data-edit="${r.id}" role="button" tabindex="0"><div class="rt"><span>${esc(r.name||r.place||c.name)}</span><button class="ck ${r.seen?'on':''}" data-seen="${r.id}" aria-label="Marcar como assistida" aria-pressed="${r.seen?'true':'false'}">\u2713</button></div><div class="rcat"><span class="bar" style="background:${c.color}"></span>${esc(c.name)}<span class="chev">\u203a</span></div><div class="rd">${r.name&&r.place?esc(r.place)+' \u00b7 ':''}${dlabel(r)} \u00b7 ${r.time||'--:--'}${lv?' \u00b7 <span class="lv">Ao Vivo</span>':d?' \u00b7 conclu\u00edda':''}</div></div>`};
+ return `<div class="hero" style="background:linear-gradient(180deg,${c.color}b3,rgba(2,41,58,0))"><div class="hr"><button class="back" data-a="back">\u2039 Categorias</button></div><h1>${esc(c.name)}</h1><div class="hs"><b>${dn.length}</b> DE ${L.length} ${L.length===1?'ETAPA':'ETAPAS'} \u00b7 ${catYear}</div><div class="seg">${L.map(r=>`<i class="${done(r)?'on':''}"></i>`).join('')}</div></div>`
+ +`<div class="stat"><span>${dn.length} CONCLU\u00cdDAS \u00b7 ${L.filter(r=>r.seen).length} ASSISTIDAS</span><select id="yr" aria-label="Ano">${yrs.map(y=>`<option ${y===catYear?'selected':''}>${y}</option>`).join('')}</select></div>`
+ +(dn.length?`<div class="sec">Corridas anteriores</div>`+dn.slice().reverse().map(card).join(''):'')
+ +(up.length?up.map(card).join(''):`<div class="card empty"><b>Nenhuma corrida pela frente</b>Toque no + para adicionar.</div>`)}
 function dayName(k){const t0=new Date();const a=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()).getTime();const b=new Date(k+'T12:00');const df=Math.round((new Date(b.getFullYear(),b.getMonth(),b.getDate()).getTime()-a)/864e5);if(df===0)return 'Hoje';if(df===1)return 'Amanhã';return b.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}
 function catGroups(){
  const rowC=c=>{const n=S.races.filter(r=>r.cat===c.id&&ts(r)>=Date.now()).length;return `<button class="row" data-cat="${c.id}"><div class="r1"><span class="l"><span class="bar" style="background:${c.color}"></span>${esc(c.name)}</span><span class="s" style="font-weight:500;color:var(--mu)">${n} rest.</span></div></button>`};
@@ -129,19 +208,21 @@ function catGroups(){
  if(lo.length)o+=`<div class="gh"><span>Sem separador</span></div><div class="card">${lo.map(rowC).join('')}</div>`;
  return o}
 function view(){
+ purge();
  if(!S.ordered)S.cats.sort((a,b)=>a.name.localeCompare(b.name,'pt-BR',{numeric:true,sensitivity:'base'}));
  let h=`<header><div class="logo">Larg<b>ada</b></div><button class="ib" data-a="settings" aria-label="Configurações">${ICON.gear}</button></header>`;
  if(tab==='home'){
   const n0=new Date(),st=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate()).getTime(),en=st+7*864e5;
-  const wk=S.races.filter(r=>ts(r)>=st&&ts(r)<en).sort((a,b)=>ts(a)-ts(b));
-  h+=`<div class="sec" style="margin-top:6px">Corridas da semana</div>`;
-  if(!wk.length)h+=`<div class="card empty"><b>Semana livre</b>Nenhuma corrida nos próximos 7 dias. Toque no + para adicionar ou veja o Calendário.</div>`;
+  const wk=S.races.filter(r=>ts(r)>=st&&ts(r)<en&&!done(r)).sort((a,b)=>ts(a)-ts(b));
+    if(!wk.length)h+=`<div class="card empty"><b>Semana livre</b>Nenhuma corrida nos próximos 7 dias. Toque no + para adicionar ou veja o Calendário.</div>`;
   else{const days={};wk.forEach(r=>(days[r.date]=days[r.date]||[]).push(r));Object.keys(days).sort().forEach(k=>{h+=`<div class="sec day">${dayName(k)}</div><div class="card">${days[k].map(raceRow).join('')}</div>`})}
+ } else if(tab==='cat'){
+  h+=catPage();
  } else if(tab==='all'){
   
   const all=S.races.filter(r=>filter==='all'||r.cat===filter).sort((a,b)=>ts(a)-ts(b));
-  const up=all.filter(r=>ts(r)>=Date.now()-36e5),pa=all.filter(r=>ts(r)<Date.now()-36e5).reverse();
-  if(!up.length)h+=`<div class="card empty"><b>Nenhuma corrida marcada</b>${S.cats.length?'Toque no + para adicionar a data de uma corrida.':'Crie uma categoria primeiro, depois adicione corridas.'}</div>`;
+  const _d=new Date(),_st=new Date(_d.getFullYear(),_d.getMonth(),_d.getDate()).getTime(),_en=_st+7*864e5;const up=all.filter(r=>ts(r)>=_en),pa=[];
+  if(!up.length)h+=`<div class="card empty"><b>Nada além dos próximos 7 dias</b>As corridas da semana estão na aba Início.</div>`;
   else h+=`<div class="card">${up.map(raceRow).join('')}</div>`;
   if(pa.length)h+=`<div class="sec">Passadas</div><div class="card">${pa.map(raceRow).join('')}</div>`;
  } else {
@@ -150,7 +231,7 @@ function view(){
   else h+=catGroups();
   
  }
- h+=`<nav><div><button class="${tab==='home'?'on':''}" data-t="home">${ICON.home}Início</button><button class="${tab==='all'?'on':''}" data-t="all">${ICON.cal}Calendário</button><button class="${tab==='cats'?'on':''}" data-t="cats">${ICON.flag}Categorias</button></div></nav>`;
+ h+=`<nav><div><button class="${tab==='home'?'on':''}" data-t="home">${ICON.home}Início</button><button class="${tab==='all'?'on':''}" data-t="all">${ICON.cal}Calendário</button><button class="${tab==='cats'||tab==='cat'?'on':''}" data-t="cats">${ICON.flag}Categorias</button></div></nav>`;
  if(tab!=='cats'&&S.cats.length)h+=`<button class="fab" data-a="newrace" aria-label="Adicionar corrida">${ICON.plus}</button>`;
  if(sheet)h+=sheetHtml();
  if(toast)h+=`<div class="toast">${esc(toast)}</div>`;
@@ -183,10 +264,10 @@ function sheetHtml(){
  const lo=S.cats.filter(c=>!S.groups.some(g=>g.id===c.g));
  return `<div class="ov" data-a="close"><div class="sheet" data-stop><h2>Ordem</h2><label style="margin-top:0">Separadores</label><div class="card" style="padding:0 14px">${S.groups.map(g=>line(g,S.groups,'g')).join('')}</div><label>Categorias</label>${blocks}${lo.length?`<div class="note" style="margin-top:14px">Sem separador</div><div class="card" style="padding:0 14px">${lo.map(c=>line(c,lo,'c')).join('')}</div>`:''}<div class="btns"><button class="btn g" data-a="az">Ordenar categorias de A a Z</button></div><div class="btns"><button class="btn" data-a="close">Concluir</button></div></div></div>`}
  if(sheet.k==='settings'){const p=('Notification' in window)?Notification.permission:'indisponível';
- return `<div class="ov" data-a="close"><div class="sheet" data-stop><h2>Configurações</h2><label style="margin-top:0">Organizar</label><div class="btns" style="margin-top:6px"><button class="btn g" data-a="newgrp">Novo separador</button><button class="btn g" data-a="newcat">Nova categoria</button></div>${S.groups.length?`<label>Separadores</label><div class="card" style="padding:0 14px">${S.groups.map(g=>`<button class="row" data-grp="${g.id}" style="padding:13px 0"><div class="r1"><span>${esc(g.name)}</span><span class="s" style="font-weight:500;color:var(--mu)">Editar</span></div></button>`).join('')}</div>`:''}<div class="btns" style="margin-top:14px"><button class="btn g" data-a="order">Reordenar categorias e separadores</button></div><label>Notificações</label>
+ return `<div class="ov" data-a="close"><div class="sheet" data-stop><h2>Configurações</h2><label style="margin-top:0">Organizar</label><div class="btns" style="margin-top:6px"><button class="btn g" data-a="newgrp">Novo separador</button><button class="btn g" data-a="newcat">Nova categoria</button></div>${S.groups.length?`<label>Separadores</label><div class="card" style="padding:0 14px">${S.groups.map(g=>`<button class="row" data-grp="${g.id}" style="padding:13px 0"><div class="r1"><span>${esc(g.name)}</span><span class="s" style="font-weight:500;color:var(--mu)">Editar</span></div></button>`).join('')}</div>`:''}${S.cats.length?`<label>Categorias</label><div class="card" style="padding:0 14px">${S.cats.map(c=>`<button class="row" data-ecat="${c.id}"><div class="r1"><span class="l"><span class="bar" style="background:${c.color}"></span>${esc(c.name)}</span><span class="s" style="font-weight:500;color:var(--mu)">Editar</span></div></button>`).join('')}</div>`:''}<div class="btns" style="margin-top:14px"><button class="btn g" data-a="order">Reordenar categorias e separadores</button></div><label>Notificações</label>
  <p class="note">Estado: <b>${p==='granted'?'ativadas':p==='denied'?'bloqueadas no navegador':p==='default'?'ainda não ativadas':'sem suporte neste navegador'}</b></p>
  ${NATIVE()?`<div class="btns"><button class="btn" data-a="testnotif">Testar notificação (10 s)</button></div><div class="btns"><button class="btn g" data-a="exact">Permitir alarmes exatos</button></div>`:`<div class="btns"><button class="btn" data-a="perm">Ativar notificações</button></div>`}
- <label>Aviso padrão para novas corridas</label><select id="f-def">${LEADS.map(l=>`<option value="${l[0]}" ${S.defLead===l[0]?'selected':''}>${l[1]}</option>`).join('')}</select>
+ ${S.cats.length?`<label>Notificações por categoria</label><div class="card" style="padding:0 14px">${S.cats.map(c=>`<div class="ord"><span style="display:flex;align-items:center;gap:12px"><span class="bar" style="background:${c.color}"></span>${esc(c.name)}</span><button class="tg ${c.notif===false?'':'on'}" data-tg="${c.id}" aria-label="Notificações de ${esc(c.name)}"></button></div>`).join('')}</div>`:''}<label>Aviso padrão para novas corridas</label><select id="f-def">${LEADS.map(l=>`<option value="${l[0]}" ${S.defLead===l[0]?'selected':''}>${l[1]}</option>`).join('')}</select>
  <p class="note">Os avisos disparam enquanto esta página estiver aberta (também em segundo plano, se o navegador permitir). Se o aviso do sistema não estiver disponível, um alerta aparece aqui dentro do app.</p>
  <div class="btns"><button class="btn g" data-a="savedef">Fechar</button></div></div></div>`}
  return '';
@@ -199,6 +280,10 @@ function move(k,id,dir){
  S.ordered=1;save();
  const sc=document.querySelector('.sheet'),y=sc?sc.scrollTop:0;view();
  const n=document.querySelector('.sheet');if(n)n.scrollTop=y}
+const LIVE=15e5;
+function purge(){}
+function done(r){return ts(r)+LIVE<=Date.now()}
+function nOn(r){return r.lead>=0&&cat(r.cat).notif!==false}
 function NATIVE(){return !!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()&&Capacitor.Plugins&&Capacitor.Plugins.LocalNotifications)}
 function LN(){return Capacitor.Plugins.LocalNotifications}
 function leadTxt(m){return m>=1440?Math.round(m/1440)+(m>=2880?' dias':' dia'):m>=60?Math.round(m/60)+(m>=120?' horas':' hora'):m+' min'}
@@ -211,7 +296,7 @@ async function _sched(){
   const pend=await LN().getPending();
   if(pend.notifications&&pend.notifications.length)await LN().cancel({notifications:pend.notifications});
   const list=[];
-  S.races.forEach((r,i)=>{if(r.lead<0)return;const at=ts(r)-r.lead*6e4;if(at<=Date.now()+3000)return;
+  S.races.forEach((r,i)=>{if(!nOn(r))return;const at=ts(r)-r.lead*6e4;if(at<=Date.now()+3000)return;
    list.push({id:1000+i,title:cat(r.cat).name+(r.name?' \u00b7 '+r.name:''),body:(r.lead?'Come\u00e7a em '+leadTxt(r.lead):'Come\u00e7a agora')+(r.place?' \u00b7 '+r.place:''),schedule:{at:new Date(at),allowWhileIdle:true}})});
   if(list.length)await LN().schedule({notifications:list})
  }catch(e){}
@@ -231,23 +316,26 @@ async function exactAlarm(){
 }
 function say(m){toast=m;view();setTimeout(()=>{toast='';view()},4500)}
 function check(){let ch=false;const now=Date.now();
- S.races.forEach(r=>{if(r.lead<0||r.fired)return;const t=ts(r),at=t-r.lead*6e4;
+ S.races.forEach(r=>{if(!nOn(r)||r.fired)return;const t=ts(r),at=t-r.lead*6e4;
   if(now>=at&&now<t+36e5){r.fired=1;ch=true;const msg=cat(r.cat).name+(r.name?' · '+r.name:'')+' '+rel(t).replace('encerrada','começou');
    try{if('Notification' in window&&Notification.permission==='granted')new Notification('Corrida chegando',{body:msg})}catch(e){}
    say(msg)}
   else if(now>=t+36e5){r.fired=1;ch=true}});
  if(ch)save()}
 document.addEventListener('click',e=>{
- const t=e.target.closest('[data-a],[data-t],[data-f],[data-edit],[data-cat],[data-col],[data-grp],[data-mv]');
+ const t=e.target.closest('[data-a],[data-t],[data-f],[data-edit],[data-cat],[data-col],[data-grp],[data-mv],[data-tg],[data-seen],[data-ecat]');
  if(!t){return}
  if(t.dataset.a==='close'&&e.target.closest('[data-stop]')&&!t.classList.contains('btn')&&e.target.closest('.ov')===t&&e.target!==t)return;
  if(e.target.closest('[data-stop]')&&t.dataset.a==='close'&&!t.classList.contains('btn'))return;
  const d=t.dataset;
+ if(d.seen){const r=S.races.find(x=>x.id===d.seen);if(r){r.seen=!r.seen;save();view()}return}
+ if(d.ecat){sheet={k:'cat',d:{...S.cats.find(c=>c.id===d.ecat)}};confirmDel=false;view();return}
+ if(d.tg){const c=S.cats.find(x=>x.id===d.tg);if(c){c.notif=(c.notif===false);save();const sc=document.querySelector('.sheet'),y=sc?sc.scrollTop:0;view();const n=document.querySelector('.sheet');if(n)n.scrollTop=y}return}
  if(d.mv){const p=d.mv.split(':');move(p[0],p[1],+p[2]);return}
  if(d.t){tab=d.t;view();return}
  if(d.f){filter=d.f;view();return}
  if(d.edit){sheet={k:'race',d:{...S.races.find(r=>r.id===d.edit)}};confirmDel=false;view();return}
- if(d.cat){sheet={k:'cat',d:{...S.cats.find(c=>c.id===d.cat)}};confirmDel=false;view();return}
+ if(d.cat){curCat=d.cat;catYear=null;tab='cat';window.scrollTo(0,0);view();return}
  if(d.grp){sheet={k:'grp',d:{...S.groups.find(g=>g.id===d.grp)}};confirmDel=false;view();return}
  if(d.col){sheet.d.name=$('#f-cname').value;sheet.d.g=$('#f-cg').value;sheet.d.color=d.col;view();return}
  switch(d.a){
@@ -256,11 +344,13 @@ document.addEventListener('click',e=>{
   case'savegrp':{const g=sheet.d;g.name=$('#f-gname').value.trim();if(!g.name){say('Dê um nome para o separador.');break}if(g.id){S.groups=S.groups.map(x=>x.id===g.id?g:x)}else{g.id=uid();S.groups.push(g)}save();sheet=null;view();break}
   case'delgrp':if(!confirmDel){confirmDel=true;view();break}S.groups=S.groups.filter(x=>x.id!==sheet.d.id);S.cats.forEach(c=>{if(c.g===sheet.d.id)c.g=''});save();sheet=null;confirmDel=false;view();break;
   case'settings':sheet={k:'settings'};view();break;
+  case'back':tab='cats';view();break;
+  case'editcat':sheet={k:'cat',d:{...S.cats.find(c=>c.id===curCat)}};confirmDel=false;view();break;
   case'testnotif':testNotif();break;
   case'exact':exactAlarm();break;
   case'order':sheet={k:'order'};view();break;
   case'az':S.ordered=0;save();view();break;
-  case'newrace':{const dt=new Date(Date.now()+864e5);sheet={k:'race',d:{id:'',cat:filter!=='all'?filter:S.cats[0].id,name:'',place:'',date:dt.toISOString().slice(0,10),time:'12:00',info:'',lead:S.defLead}};view();break}
+  case'newrace':{const dt=new Date(Date.now()+864e5);sheet={k:'race',d:{id:'',cat:(tab==='cat'&&curCat)?curCat:S.cats[0].id,name:'',place:'',date:dt.toISOString().slice(0,10),time:'12:00',info:'',lead:S.defLead}};view();break}
   case'newcat':sheet={k:'cat',d:{id:'',name:'',g:S.groups[0]?S.groups[0].id:'',color:COLORS[S.cats.length%COLORS.length]}};view();break;
   case'saverace':{const r=sheet.d;r.cat=$('#f-cat').value;r.name=$('#f-name').value.trim()||'Corrida';r.place=$('#f-place').value.trim();r.date=$('#f-date').value;r.time=$('#f-time').value;r.info='';r.lead=+$('#f-lead').value;
    if(!r.date){say('Escolha a data da corrida.');break}
@@ -270,12 +360,13 @@ document.addEventListener('click',e=>{
    if(c.id){S.cats=S.cats.map(x=>x.id===c.id?c:x)}else{c.id=uid();S.cats.push(c)}
    save();sheet=null;view();break}
   case'delrace':if(!confirmDel){confirmDel=true;view();break}S.races=S.races.filter(r=>r.id!==sheet.d.id);save();sheet=null;confirmDel=false;view();break;
-  case'delcat':if(!confirmDel){confirmDel=true;view();break}S.cats=S.cats.filter(c=>c.id!==sheet.d.id);S.races=S.races.filter(r=>r.cat!==sheet.d.id);if(filter===sheet.d.id)filter='all';save();sheet=null;confirmDel=false;view();break;
+  case'delcat':if(!confirmDel){confirmDel=true;view();break}S.cats=S.cats.filter(c=>c.id!==sheet.d.id);S.races=S.races.filter(r=>r.cat!==sheet.d.id);if(filter===sheet.d.id)filter='all';if(curCat===sheet.d.id){curCat=null;tab='cats'}save();sheet=null;confirmDel=false;view();break;
   case'perm':try{Notification.requestPermission().then(()=>view())}catch(err){say('Este navegador não permite notificações aqui.')}break;
   case'savedef':S.defLead=+$('#f-def').value;save();sheet=null;view();break;
  }
 });
-view();check();sched();setInterval(check,30000);
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='yr'){catYear=+e.target.value;view()}});
+view();check();sched();setInterval(()=>{check();if(!sheet&&!(document.activeElement&&document.activeElement.id==='yr'))view()},30000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){check();view()}});
 </script>
 </body>
